@@ -1,0 +1,5 @@
+d=3: r*=0.4660 (binding ('amp', np.float64(39.63)))  T_max=0.3107  F_sup=0.5404  MP floor 2/(d+1)=0.5000  margin=+0.0404  Choi-threshold T>0.2500
+d=4: r*=0.2573 (binding ('amp', np.float64(39.63)))  T_max=0.1929  F_sup=0.3947  MP floor 2/(d+1)=0.4000  margin=-0.0053  Choi-threshold T>0.2000
+d=5: r*=0.1047 (binding ('amp', np.float64(39.63)))  T_max=0.0838  F_sup=0.2670  MP floor 2/(d+1)=0.3333  margin=-0.0663  Choi-threshold T>0.1667
+d=6: r*=0.0614 (binding ('amp', np.float64(39.63)))  T_max=0.0511  F_sup=0.2093  MP floor 2/(d+1)=0.2857  margin=-0.0764  Choi-threshold T>0.1429
+d=7: r*=0.0419 (binding ('amp', np.float64(39.63)))  T_max=0.0360  F_sup=0.1737  MP floor 2/(d+1)=0.2500  margin=-0.0763  Choi-threshold T>0.1250

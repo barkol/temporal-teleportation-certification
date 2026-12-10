@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the paper and this repository."
+title: "Code and data for 'Certification of temporal teleportation from two-time Bell inequality violation'"
+type: software
+authors:
+  - family-names: Bartkiewicz
+    given-names: Karol
+    orcid: "https://orcid.org/0000-0002-5355-7756"
+    affiliation: "Institute of Spintronics and Quantum Information, Faculty of Physics and Astronomy, Adam Mickiewicz University, Poznań"
+  - family-names: Tulewicz
+    given-names: Patrycja
+    orcid: "https://orcid.org/0000-0002-7180-4490"
+    affiliation: "Institute of Spintronics and Quantum Information, Faculty of Physics and Astronomy, Adam Mickiewicz University, Poznań"
+version: "v1.0"
+repository-code: "https://github.com/barkol/temporal-teleportation-certification"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Certification of temporal teleportation from two-time Bell inequality violation"
+  authors:
+    - family-names: Bartkiewicz
+      given-names: Karol
+    - family-names: Tulewicz
+      given-names: Patrycja
+  year: 2026

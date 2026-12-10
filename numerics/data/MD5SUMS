@@ -1,0 +1,14 @@
+d535444b2225c78d393d9ec149f6bc5a  central_d2.npz
+0d2dc650b64f29d75a1d198f8ba0c956  central_d3_full.npz
+8c4c016d3c2f0974d47ce12acae2799c  central_d3.npz
+c7cb32a521db7058510d46a2f9810cfd  central_d4.npz
+114057fbd6f5a2e940c914de625da8cf  edge_fdi.npz
+0d6c6cb7e8a4538c5f4e0f49f5a6a352  MC_d2_full_adapted.npz
+c9f646d7b28585371c0c8d5f2c7aed6f  MC_d3_full_adapted.npz
+6ccbb32081557648f231f3801ebfb126  MC_d3_shortt.npz
+f2309365be8de5fa9e2e3c0cbce2b930  MC_d3_tnr_adapted.npz
+b7bbe3619a0da4fdcd55498947de6960  MC_d3_tnr_canonical.npz
+f0ef2e9028245de1f6fb1782190625af  MC_d4_full_adapted.npz
+12ff5f6747f175f029c591c7bb4e5186  MC_d5_full_adapted.npz
+99a8b79f56a21d1aa73801ebb478de6c  MC_d5_tnr_adapted.npz
+b10dbb256d7a62e30a998df128cdc3bb  conventions_d3.json

@@ -1,0 +1,19 @@
+name: temporal-teleportation-certification
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.3.5
+  - scipy=1.16.3
+  - sympy=1.14.0
+  - matplotlib=3.10.6
+  - pillow
+  - pip
+  - pip:
+      - cvxpy==1.8.2
+      - mosek==11.1.11
+      - highspy>=1.7
+      - scs>=3.2
+# MOSEK needs a licence file; without it the code falls back to SCS.
+# LaTeX (pdflatex, dvipng) is required for text rendering in the figures.
+# Blender 4.5 is required for the rendered scenes of figure 1.

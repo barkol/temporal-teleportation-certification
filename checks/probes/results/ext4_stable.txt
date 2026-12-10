@@ -1,0 +1,3 @@
+d=4: T0=0.5000  max AD T/p=0.9624 at t=1.663 (T/p at t=30: 1.57e-06)  honest weight r_E=1.0000  F_guarantee=0.6250 vs classical 0.4000  [d=3 analogue: 0.5404 vs 0.5]
+d=6: T0=0.5000  max AD T/p=1.3235 at t=1.256 (T/p at t=30: 1.75e-08)  honest weight r_E=0.7556  F_guarantee=0.4815 vs classical 0.2857  [d=3 analogue: 0.5404 vs 0.5]
+d=8: T0=0.5000  max AD T/p=1.7140 at t=1.068 (T/p at t=30: 1.14e-08)  honest weight r_E=0.5834  F_guarantee=0.3802 vs classical 0.2222  [d=3 analogue: 0.5404 vs 0.5]

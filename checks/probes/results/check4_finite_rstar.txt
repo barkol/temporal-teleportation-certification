@@ -1,0 +1,8 @@
+t=0.1: W=T=0.2811  asymptotic F>=0.5207  n_min(T_low>1/4)=16097  exact F: depol 0.9366, phase 0.9524
+   n= 10000: eps=0.0395  T_low(W)=0.2416  F>=0.4944  | sim: P(T_low>1/4)=0.11  max T_low=0.2767  exceed W: 0
+   n= 20000: eps=0.0279  T_low(W)=0.2532  F>=0.5021  | sim: P(T_low>1/4)=0.75  max T_low=0.2730  exceed W: 0
+   n=100000: eps=0.0125  T_low(W)=0.2686  F>=0.5124  | sim: P(T_low>1/4)=1.00  max T_low=0.2768  exceed W: 0
+t->0: W=T=0.3107  asymptotic F>=0.5404  n_min(T_low>1/4)=4230  exact F: depol 1.0000, phase 1.0000
+   n= 10000: eps=0.0395  T_low(W)=0.2712  F>=0.5141  | sim: P(T_low>1/4)=1.00  max T_low=0.2981  exceed W: 0
+   n= 20000: eps=0.0279  T_low(W)=0.2828  F>=0.5218  | sim: P(T_low>1/4)=1.00  max T_low=0.3038  exceed W: 0
+   n=100000: eps=0.0125  T_low(W)=0.2982  F>=0.5321  | sim: P(T_low>1/4)=1.00  max T_low=0.3069  exceed W: 0

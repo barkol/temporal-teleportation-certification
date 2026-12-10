@@ -1,0 +1,10 @@
+max(T-p) over 300 random compositions: -8.090917844594259e-07
+max(T-p) over 300 random mixtures    : -0.009228546261387804
+max |T_LP - lemma| on compositions   : 1.681326518981896e-15
+AD with random storage time: T = 0.1469482351138569  p = 0.3328835919656179
+phase-covariant unitary diag(1,w,w^2): T = 0.31066017177982186  p = -0.12500000000000003
+AD, random storage time (exp, mean 2): p_true=0.3329  p_fitAD=0.2786 (t_fit=1.295)  T=0.1469
+q=0.2: q*id+(1-q)*AD(t=8): p_true=0.2038  p_fitAD=0.1128 (t_fit=2.453)  T=0.0658
+q=0.4: q*id+(1-q)*AD(t=8): p_true=0.4028  p_fitAD=0.2467 (t_fit=1.439)  T=0.1270
+q=0.6: q*id+(1-q)*AD(t=8): p_true=0.6019  p_fitAD=0.5206 (t_fit=0.619)  T=0.1882
+AD(0.5) then phase damping e=0.3: p_true=0.2611  p_fitAD=0.4510 (t_fit=0.766)  T=0.0712

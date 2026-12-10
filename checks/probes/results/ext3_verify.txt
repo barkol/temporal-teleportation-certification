@@ -1,0 +1,6 @@
+d=4 even-harmonic probe: max |T_LP - lemma| over 18 cases = 5.55e-16
+   AD: max T/p = inf at t = 73.496;  T/p at t=80: inf;  T(t->0) = 0.5000
+   guarantee F = 1/4 + 3/4*0.5 = 0.6250;  entangled-Choi threshold T > 1/(d+1) = 0.200
+   AD window T>1/5: t < 1.138;  depol/phase window: e*0.5 > 0.2 -> t < 0.916
+d=6 even-support probe: T0=0.5000  max AD T/p=1.3234  -> F=0.5833 vs classical 0.2857
+d=8 even-support probe: T0=0.5000  max AD T/p=1.7139  -> F=0.5625 vs classical 0.2222

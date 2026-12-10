@@ -1,0 +1,37 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# The datasets in numerics/data/ ARE tracked: this repository is the source of
+# the data, not a copy of it (see README, "Where the data live").  Only the
+# by-products below stay out: they are rebuilt from the tracked data and code.
+numerics/figs/*
+!numerics/figs/.gitkeep
+figures/out/
+figures/preview/
+figures/data/*
+!figures/data/.gitkeep
+numerics/data/parts/
+numerics/cache/
+numerics/logs/
+*.ckpt.npy
+*.tmp.npy
+deposit/
+
+# Editor / OS cruft
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# LaTeX artefacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz

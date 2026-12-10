@@ -1,0 +1,22 @@
+{
+ "n": 1000720,
+ "fraction_changed_gt_1e-9": 0.0813014629466784,
+ "fraction_changed_gt_1e-6": 0.0812165241026461,
+ "fraction_changed_gt_1e-3": 0.07483212087297146,
+ "max_abs_change": 0.1618648669820859,
+ "zero_set_equal": true,
+ "per_channel": {
+  "amp": {
+   "fraction_changed_gt_1e-6": 0.1421886249100072,
+   "max_abs_change": 0.1618648669820859
+  },
+  "depol": {
+   "fraction_changed_gt_1e-6": 0.0,
+   "max_abs_change": 1.288947848454569e-07
+  },
+  "phase": {
+   "fraction_changed_gt_1e-6": 0.10160285057857388,
+   "max_abs_change": 0.16163517188319143
+  }
+ }
+}

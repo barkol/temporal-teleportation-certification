@@ -1,0 +1,26 @@
+(a) d=3: max honest T0 over Fourier-diagonal probes = 0.310660 -> guarantee 0.540440
+(a) d=4: max honest T0 over Fourier-diagonal probes = 0.500000 -> guarantee 0.625000
+(b) rho_r* (d=3), nbar=0.0: max_t T/p (thermal AD) = 1.0000
+(b) rho_r* (d=3), nbar=0.02: max_t T/p (thermal AD) = 0.9743
+(b) rho_r* (d=3), nbar=0.05: max_t T/p (thermal AD) = 0.9456
+(b) rho_r* (d=3), nbar=0.1: max_t T/p (thermal AD) = 0.9135
+(b) rho_r* (d=3), nbar=0.2: max_t T/p (thermal AD) = 0.8778
+(b) rho_r* (d=3), nbar=0.5: max_t T/p (thermal AD) = 0.8402
+(b) rho_r* (d=3), nbar=1.0: max_t T/p (thermal AD) = 26.2567
+(b) rho_e (d=4), nbar=0.0: max_t T/p (thermal AD) = 0.9624
+(b) rho_e (d=4), nbar=0.02: max_t T/p (thermal AD) = 0.9511
+(b) rho_e (d=4), nbar=0.05: max_t T/p (thermal AD) = 0.9368
+(b) rho_e (d=4), nbar=0.1: max_t T/p (thermal AD) = 0.9183
+(b) rho_e (d=4), nbar=0.2: max_t T/p (thermal AD) = 0.8948
+(b) rho_e (d=4), nbar=0.5: max_t T/p (thermal AD) = 0.8677
+(b) rho_e (d=4), nbar=1.0: max_t T/p (thermal AD) = 0.8586
+rho_r*, nbar=0.5: max T/p=0.840 at t=28.82 (T=8.58e-11, p=1.02e-10); min p=4.23e-11
+rho_r*, nbar=0.6: max T/p=0.835 at t=30.00 (T=4.39e-12, p=5.26e-12); min p=5.26e-12
+rho_r*, nbar=0.7: max T/p=0.832 at t=30.00 (T=5.11e-13, p=6.14e-13); min p=6.14e-13
+rho_r*, nbar=0.8: max T/p=0.836 at t=29.09 (T=1.37e-13, p=1.64e-13); min p=6.89e-14
+rho_r*, nbar=0.9: max T/p=0.918 at t=29.48 (T=1.04e-14, p=1.13e-14); min p=9.10e-15
+rho_r*, nbar=1.0: max T/p=26.257 at t=29.22 (T=1.46e-15, p=5.55e-17); min p=5.55e-17
+rho_e,  nbar=1.0: max T/p=0.859 at t=0.52; min p=3.89e-13
+rho_e,  nbar=1.5: max T/p=inf at t=29.87; min p=-1.53e-15
+rho_e,  nbar=2.0: max T/p=0.858 at t=0.32; min p=-1.81e-15
+LP check rho_r*, nbar=1, t=29.22: T_LP=-1.3656e-14, lemma T=1.4575e-15, p=5.5511e-17
